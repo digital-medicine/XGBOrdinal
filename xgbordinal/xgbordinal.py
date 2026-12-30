@@ -19,16 +19,14 @@ except ImportError:
 
 class XGBOrdinal(XGBClassifier):
     def __init__(self, aggregation='weighted', norm=True, **extra_params):
-        # Initialize the ordinal classifier
         self.clf = XGBClassifier
         self.aggregation = aggregation
         self.norm = norm
-        self.model_weights = None  # Weighting for model
-        self.kwargs = extra_params  # Store extra parameters
+        self.model_weights = None
+        self.kwargs = extra_params
         super().__init__(**extra_params)
 
     def set_model_weights(self, y):
-        # Calculate model weights based on aggregation type
         if self.aggregation == 'weighted':
             class_dist = np.bincount(y)
             absolute_model_weights = class_dist[:-1] + class_dist[1:]
@@ -39,34 +37,25 @@ class XGBOrdinal(XGBClassifier):
             raise NotImplementedError(f"{self.aggregation} is not implemented yet!")
 
     def fit(self, X: ArrayLike, y: ArrayLike, **fit_params: Any) -> "XGBOrdinal":
-        # Identify the number of unique ordinal classes
         self.unique_classes = np.unique(y)
         self.n_classes_ = len(self.unique_classes)
         self.number_clfs = self.n_classes_ - 1
-        self.clfs = {}  # Dictionary to hold the binary classifiers
+        self.clfs = {}
 
-        # Extract eval_set from fit_params if provided
         self.eval_set = fit_params.pop('eval_set', None)
-
-        # Set model weights
         self.set_model_weights(y)
 
-        # Create and fit k-1 classifiers
         for i in range(self.number_clfs):
-            # Generate binary labels for "class > C_i"
+            # Binary label for threshold i: 1{y > class_i}.
             binary_y = (y > self.unique_classes[i]).astype(int)
-            
-            # Create a binary classifier for each threshold
             self.clfs[i] = clone(self.clf(**self.kwargs))
 
-            # Adjust eval_set for the current binary classifier if provided
             if self.eval_set is not None:
                 binary_eval_set = [(X_val, (y_val > self.unique_classes[i]).astype(int)) for X_val, y_val in self.eval_set]
                 self.clfs[i].fit(X, binary_y, eval_set=binary_eval_set, **fit_params)
             else:
                 self.clfs[i].fit(X, binary_y, **fit_params)
 
-        # Aggregate errors across classifiers if eval_set is provided
         if self.eval_set is not None:
             self.evals_result_ = utils.copy_structure(self.clfs[0].evals_result_)
             for j in self.clfs[0].evals_result_:
@@ -81,10 +70,9 @@ class XGBOrdinal(XGBClassifier):
         return self
     
     def predict_proba(self, X: ArrayLike) -> np.ndarray:
-        # Predict cumulative probabilities for each binary classifier
         cumulative_probas = np.array([self.clfs[i].predict_proba(X)[:, 1] for i in range(self.number_clfs)]).T
 
-        # Calculate probabilities for ordinal classification
+        # Per-class probability = difference of consecutive cumulative probabilities.
         probas = np.zeros((X.shape[0], self.n_classes_))
 
         probas[:, 0] = 1 - cumulative_probas[:, 0]
@@ -92,35 +80,34 @@ class XGBOrdinal(XGBClassifier):
         probas[:, -1] = cumulative_probas[:, -1]
 
         if self.norm:
-            # Replace all negative values with zero
+            # The K-1 classifiers are fit independently, so cumulative_probas is not
+            # guaranteed monotonic; differencing it can then produce negative entries.
             probas = np.maximum(0, probas)
-            # Normalize the results so that the probabilities sum to 1 for each sample
             probas = probas / probas.sum(axis=1, keepdims=True)
 
         return probas
 
     def predict(self, X: ArrayLike) -> ArrayLike:
-        # Predict the class with the highest probability
         probas = self.predict_proba(X)
         return self.unique_classes[np.argmax(probas, axis=1)]
 
     def set_params(self, **params: Any) -> "XGBOrdinal":
-        # Store parameters in kwargs to apply them later in fit
+        # Deferred to self.kwargs rather than applied immediately: fit() rebuilds
+        # each self.clfs[i] from self.kwargs each time, so that's the only place they take effect.
         for key, value in params.items():
             self.kwargs[key] = value
-    
+
         return self
 
     def get_params(self, deep: bool = True) -> Dict[str, Any]:
-        # Get parameters of the estimator
         params = super().get_params(deep)
-        # Include additional parameters stored in kwargs
         if hasattr(self, "kwargs") and isinstance(self.kwargs, dict):
             params.update(self.kwargs)
         return params
 
     def feature_importance(self, importance_type: str = 'gain') -> dict:
-        # Calculate mean feature importance across all classifiers
+        # Weighted by self.model_weights (see set_model_weights) rather than a plain
+        # mean across the K-1 per-threshold classifiers.
         mean_feature_importance = {}
         for p in range(self.number_clfs):
             feature_importance = self.clfs[p].get_booster().get_score(importance_type=importance_type)

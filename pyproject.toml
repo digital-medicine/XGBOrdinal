@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "xgbordinal"
-version = "1.0.1"
+version = "2.0.0"
 authors = [
   { name="Fabian Kahl", email="fabian.kahl@ukbonn.de" },
 ]
@@ -12,8 +12,8 @@ description = "XGBOrdinal: An XGBoost Extension for Ordinal Data"
 readme = "README.md"
 license = {file = "LICENSE.txt"}
 dependencies = [
-    "scikit-learn>=1.3.0",
-    "xgboost>=2.0.3",
+    "scikit-learn>=1.3.0,<1.8",
+    "xgboost>=2.1.2",
     "pandas>=2.0.3"
 ]
 requires-python = ">=3.10"
@@ -27,3 +27,11 @@ classifiers = [
 Homepage = "https://github.com/digital-medicine/XGBOrdinal"
 Repository = "https://github.com/digital-medicine/XGBOrdinal"
 Issues = "https://github.com/digital-medicine/XGBOrdinal/issues"
+Changelog = "https://github.com/digital-medicine/XGBOrdinal/blob/main/CHANGELOG.md"
+
+# The PyPI package holds the library only, not the paper's experiments and results.
+[tool.hatch.build.targets.wheel]
+packages = ["xgbordinal"]
+
+[tool.hatch.build.targets.sdist]
+only-include = ["xgbordinal", "demo.py", "demo.ipynb", "CHANGELOG.md"]

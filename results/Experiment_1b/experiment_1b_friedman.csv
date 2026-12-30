@@ -1,0 +1,9 @@
+experiment,metric,n_datasets_used,datasets_dropped,friedman_stat,friedman_p,family
+Experiment 1b (ORCA XGBoost wrappers),mze,17,[],11.188235294117646,0.010750368212253713,xgbordinalv2_vs_rest
+Experiment 1b (ORCA XGBoost wrappers),mae,17,[],9.355029585798828,0.024924680637164767,xgbordinalv2_vs_rest
+Experiment 1b (ORCA XGBoost wrappers),amae,17,[],0.5999999999999943,0.8964323733419127,xgbordinalv2_vs_rest
+Experiment 1b (ORCA XGBoost wrappers),qwk,17,[],2.6470588235293917,0.44929918950133296,xgbordinalv2_vs_rest
+Experiment 1b (ORCA XGBoost wrappers),rps,17,[],33.14117647058822,3.007225253364716e-07,xgbordinalv2_vs_rest
+Experiment 1b (ORCA XGBoost wrappers),log_loss,17,[],40.976470588235316,6.614776410477901e-09,xgbordinalv2_vs_rest
+Experiment 1b (ORCA XGBoost wrappers),brier,17,[],36.317647058823525,6.415366226711132e-08,xgbordinalv2_vs_rest
+Experiment 1b (ORCA XGBoost wrappers),unimodality_proportion,17,[],38.12500000000001,2.6593778263661572e-08,xgbordinalv2_vs_rest

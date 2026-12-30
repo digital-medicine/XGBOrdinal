@@ -1,0 +1,25 @@
+{
+    "title": "XGBOrdinal: Python package and experiments for ordinal classification with XGBoost",
+    "description": "<p>XGBOrdinal is a classifier for ordinal data based on XGBoost. Version 2 is the default. It is described in the paper \"XGBOrdinalV2: A Unified Cumulative Link Classifier with Distance-Weighted Loss for Ordinal Classification on Tabular Data\" by Fabian Kahl and Stephan M. Jonas (accepted for publication in PeerJ Computer Science).</p><p>The folders experiments and results contain the code and results of that paper. The datasets are not included. The folder data explains how to get them.</p><p>Version 1 is included as XGBOrdinalV1. It is described in the paper \"XGBOrdinal: An XGBoost Extension for Ordinal Data\" (MIE 2025, https://doi.org/10.3233/shti250380).</p>",
+    "creators": [
+        {
+            "name": "Kahl, Fabian",
+            "affiliation": "University of Bonn, University Hospital Bonn, Institute for Digital Medicine",
+            "orcid": "0009-0003-2741-2611"
+        },
+        {
+            "name": "Jonas, Stephan M.",
+            "affiliation": "University of Bonn, University Hospital Bonn, Institute for Digital Medicine",
+            "orcid": "0000-0002-3687-6165"
+        }
+    ],
+    "keywords": [
+        "ordinal classification",
+        "XGBoost",
+        "gradient boosting",
+        "tabular data"
+    ],
+    "license": "other-nc",
+    "access_right": "open",
+    "upload_type": "software"
+}

@@ -1,0 +1,17 @@
+experiment,metric,n_datasets_used,datasets_dropped,friedman_stat,friedman_p,family
+Experiment 3 (ablation),mze,22,[],19.552238805970166,0.0015160210595007767,alpha_vs_alpha0
+Experiment 3 (ablation),mze,22,[],19.552238805970166,0.0015160210595007767,alignment_vs_alignment
+Experiment 3 (ablation),mae,22,[],13.757485029940177,0.017225548978039726,alpha_vs_alpha0
+Experiment 3 (ablation),mae,22,[],13.757485029940177,0.017225548978039726,alignment_vs_alignment
+Experiment 3 (ablation),amae,22,[],2.276785714285765,0.809670318977763,alpha_vs_alpha0
+Experiment 3 (ablation),amae,22,[],2.276785714285765,0.809670318977763,alignment_vs_alignment
+Experiment 3 (ablation),qwk,22,[],7.893175074184006,0.1622220582573494,alpha_vs_alpha0
+Experiment 3 (ablation),qwk,22,[],7.893175074184006,0.1622220582573494,alignment_vs_alignment
+Experiment 3 (ablation),rps,22,[],22.763328998699663,0.00037460540714379505,alpha_vs_alpha0
+Experiment 3 (ablation),rps,22,[],22.763328998699663,0.00037460540714379505,alignment_vs_alignment
+Experiment 3 (ablation),log_loss,22,[],29.525357607282228,1.8285267927377206e-05,alpha_vs_alpha0
+Experiment 3 (ablation),log_loss,22,[],29.525357607282228,1.8285267927377206e-05,alignment_vs_alignment
+Experiment 3 (ablation),brier,22,[],27.860858257477272,3.875065222839218e-05,alpha_vs_alpha0
+Experiment 3 (ablation),brier,22,[],27.860858257477272,3.875065222839218e-05,alignment_vs_alignment
+Experiment 3 (ablation),unimodality_proportion,22,[],96.92528735632193,2.3484817403764277e-19,alpha_vs_alpha0
+Experiment 3 (ablation),unimodality_proportion,22,[],96.92528735632193,2.3484817403764277e-19,alignment_vs_alignment

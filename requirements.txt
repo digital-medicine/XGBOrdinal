@@ -1,4 +1,20 @@
-numpy>=1.25.1
-scikit-learn>=1.3.0
-xgboost>=2.0.3
-pandas>=2.0.3
+# Exact versions used for the experiments in the PeerJ paper, with Python 3.11.4.
+# To use only the XGBOrdinal library, run "pip install xgbordinal" instead.
+xgboost==3.2.0
+scikit-learn==1.7.2
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+ogboost==0.8.3
+ordinalgbt==0.1.2
+lightgbm==3.3.5
+dlordinal==2.7.0
+
+# Used only for running the experiments and drawing the figure, not for any
+# model. Any reasonably recent version works.
+joblib
+matplotlib
+
+# Two compared methods (the ordinal decision tree and OEAB) have no PyPI
+# release and are installed from GitHub. The commands are in the README
+# under "Setup".

@@ -1,0 +1,9 @@
+experiment,metric,n_datasets_used,datasets_dropped,friedman_stat,friedman_p,family
+Experiment 2a (TOC-UCO comparison),mze,22,[],17.622377622377627,0.001462416080519081,xgbordinalv2_vs_rest
+Experiment 2a (TOC-UCO comparison),mae,22,[],28.297674418604622,1.0854688709986957e-05,xgbordinalv2_vs_rest
+Experiment 2a (TOC-UCO comparison),amae,22,[],26.10232558139534,3.0176181481259803e-05,xgbordinalv2_vs_rest
+Experiment 2a (TOC-UCO comparison),qwk,22,[],24.09302325581391,7.651751890328243e-05,xgbordinalv2_vs_rest
+Experiment 2a (TOC-UCO comparison),rps,22,[],27.74545454545455,1.4045645748481638e-05,xgbordinalv2_vs_rest
+Experiment 2a (TOC-UCO comparison),log_loss,22,[],47.81818181818181,1.0298444397280412e-09,xgbordinalv2_vs_rest
+Experiment 2a (TOC-UCO comparison),brier,22,[],24.181818181818187,7.344372699247812e-05,xgbordinalv2_vs_rest
+Experiment 2a (TOC-UCO comparison),unimodality_proportion,22,[],22.16058394160583,0.00018619489526690161,xgbordinalv2_vs_rest

@@ -1,0 +1,9 @@
+experiment,metric,n_datasets_used,datasets_dropped,friedman_stat,friedman_p,family
+Experiment 1a (ORCA alternatives),mze,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",15.0,0.004701217146256585,xgbordinalv2_vs_rest
+Experiment 1a (ORCA alternatives),mae,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",23.46666666666667,0.0001021457231008799,xgbordinalv2_vs_rest
+Experiment 1a (ORCA alternatives),amae,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",15.133333333333326,0.004432515764579132,xgbordinalv2_vs_rest
+Experiment 1a (ORCA alternatives),qwk,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",13.799999999999983,0.007961504889483294,xgbordinalv2_vs_rest
+Experiment 1a (ORCA alternatives),rps,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",17.0,0.0019329495056011196,xgbordinalv2_vs_rest
+Experiment 1a (ORCA alternatives),log_loss,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",29.26666666666665,6.900422291623775e-06,xgbordinalv2_vs_rest
+Experiment 1a (ORCA alternatives),brier,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",16.19999999999999,0.0027622061565177,xgbordinalv2_vs_rest
+Experiment 1a (ORCA alternatives),unimodality_proportion,12,"['bondrate', 'contact-lenses', 'pasture', 'squash-stored', 'squash-unstored']",25.62831858407079,3.760155356393252e-05,xgbordinalv2_vs_rest

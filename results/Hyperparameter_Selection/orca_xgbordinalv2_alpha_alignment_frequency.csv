@@ -1,0 +1,5 @@
+unit,hyperparameter,value,count,n_total,proportion
+xgbordinalv2,alignment,monotonic,499,510,0.9784313725490196
+xgbordinalv2,alignment,normalized,11,510,0.021568627450980392
+xgbordinalv2,alpha,1,323,510,0.6333333333333333
+xgbordinalv2,alpha,2,187,510,0.36666666666666664

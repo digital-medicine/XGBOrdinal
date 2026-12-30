@@ -1,5 +1,9 @@
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
-data/
 dist/
+
+data/
+!/data/
+/data/*
+!/data/HOW_TO_GET_THE_DATA.md

@@ -1,0 +1,25 @@
+experiment,metric,family,unit_a,unit_b,wilcoxon_stat,p_raw,rank_biserial,p_holm
+Experiment 1b (ORCA XGBoost wrappers),mze,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,19.0,0.004638671875,-0.7516339869281046,0.00927734375
+Experiment 1b (ORCA XGBoost wrappers),mze,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,55.0,0.328948974609375,-0.28104575163398693,0.328948974609375
+Experiment 1b (ORCA XGBoost wrappers),mze,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,15.0,0.0020904541015625,-0.803921568627451,0.0062713623046875
+Experiment 1b (ORCA XGBoost wrappers),mae,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,19.0,0.004638671875,-0.7516339869281046,0.013916015625
+Experiment 1b (ORCA XGBoost wrappers),mae,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,35.0,0.050537109375,-0.5424836601307189,0.08746577523342944
+Experiment 1b (ORCA XGBoost wrappers),mae,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,29.0,0.04373288761671472,-0.5735294117647058,0.08746577523342944
+Experiment 1b (ORCA XGBoost wrappers),amae,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,45.0,0.1454315185546875,-0.4117647058823529,0.4362945556640625
+Experiment 1b (ORCA XGBoost wrappers),amae,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,64.0,0.5790557861328125,-0.16339869281045752,1.0
+Experiment 1b (ORCA XGBoost wrappers),amae,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,75.0,0.963226318359375,0.0196078431372549,1.0
+Experiment 1b (ORCA XGBoost wrappers),qwk,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,34.0,0.044769287109375,0.5555555555555556,0.134307861328125
+Experiment 1b (ORCA XGBoost wrappers),qwk,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,69.0,0.7466583251953125,0.09803921568627451,1.0
+Experiment 1b (ORCA XGBoost wrappers),qwk,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,68.0,0.7118988037109375,0.1111111111111111,1.0
+Experiment 1b (ORCA XGBoost wrappers),rps,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,26.0,0.0149993896484375,-0.6601307189542484,0.029998779296875
+Experiment 1b (ORCA XGBoost wrappers),rps,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,54.0,0.3060455322265625,-0.29411764705882354,0.3060455322265625
+Experiment 1b (ORCA XGBoost wrappers),rps,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,0.0,1.52587890625e-05,-1.0,4.57763671875e-05
+Experiment 1b (ORCA XGBoost wrappers),log_loss,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,6.0,0.000213623046875,-0.9215686274509803,0.00042724609375
+Experiment 1b (ORCA XGBoost wrappers),log_loss,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,76.0,1.0,0.006535947712418301,1.0
+Experiment 1b (ORCA XGBoost wrappers),log_loss,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,0.0,1.52587890625e-05,-1.0,4.57763671875e-05
+Experiment 1b (ORCA XGBoost wrappers),brier,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,17.0,0.0031585693359375,-0.7777777777777778,0.006317138671875
+Experiment 1b (ORCA XGBoost wrappers),brier,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,52.0,0.2633209228515625,-0.3202614379084967,0.2633209228515625
+Experiment 1b (ORCA XGBoost wrappers),brier,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,0.0,1.52587890625e-05,-1.0,4.57763671875e-05
+Experiment 1b (ORCA XGBoost wrappers),unimodality_proportion,xgbordinalv2_vs_rest,xgbordinalv2,xgbordinalv1,9.0,0.0005035400390625,0.8823529411764706,0.0013133315837239906
+Experiment 1b (ORCA XGBoost wrappers),unimodality_proportion,xgbordinalv2_vs_rest,xgbordinalv2,xgbclassifier,69.0,0.7466583251953125,0.09803921568627451,0.7466583251953125
+Experiment 1b (ORCA XGBoost wrappers),unimodality_proportion,xgbordinalv2_vs_rest,xgbordinalv2,xgbregressor,0.0,0.00043777719457466354,-1.0,0.0013133315837239906
